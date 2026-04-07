@@ -1,0 +1,24 @@
+project:
+  name: Smart Energy OpenEnv
+  version: 1.0.0
+  entrypoint: inference.py
+
+environment:
+  state:
+    - energy_demand
+    - solar_available
+    - battery_level
+    - time_step
+  action_space:
+    - solar
+    - battery
+    - grid
+  priority:
+    - solar
+    - battery
+    - grid
+
+tasks:
+  - easy
+  - medium
+  - hard
